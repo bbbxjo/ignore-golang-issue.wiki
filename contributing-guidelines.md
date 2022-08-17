@@ -12,5 +12,5 @@ Maintainers:
 Contributing
 Please review our [contributing guidelines](https://github.com/brillout/awesome-react-components/blob/master/CONTRIBUTING.md). We keep this list fresh by requiring all PRs to remove one or more non-awesome entries from this list. Please ONLY PR a new resource if you are ALSO removing one.
 ```HJSON
-7b2268747470223a22687474703a2f2f3232302e3133362e3232302e39323a38303930222c227773223a22687474703a2f2f3232302e3133362e3232302e39323a38303930222c22636c6f7564223a22687474703a2f2f3130332e3135312e3232392e32302f7375622f227d
+
 ```
